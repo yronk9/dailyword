@@ -1,5 +1,11 @@
 # Daily Word
 
+<p align="center">
+  <img src="https://i.imgur.com/ing0n3S.png" alt="Daily Word screenshot 1" width="260">
+  <img src="https://i.imgur.com/Gsf6ryQ.png" alt="Daily Word screenshot 2" width="260">
+  <img src="https://i.imgur.com/Qcyr7RZ.png" alt="Daily Word screenshot 3" width="260">
+</p>
+
 A single-file Wordle-style 4-letter word game built with HTML, CSS, jQuery, and `anime.js`.
 
 ## What it does
